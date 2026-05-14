@@ -10,7 +10,7 @@ export default function EsqueciSenha() {
       <View>
         <Image
           style={styles.img}
-          source={require("../assets/sesisenai.png")}
+          source={require("../assets/image.png")}
         />
       </View>
 

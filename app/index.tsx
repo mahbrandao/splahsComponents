@@ -1,18 +1,22 @@
 import { StatusBar } from 'expo-status-bar';
-import { Text, View } from 'react-native';
+import { View, Image } from 'react-native';
 import styles from './css/style';
-import LottieView from 'lottie-react-native';
 import { router } from 'expo-router';
+import { useEffect } from 'react';
+
 export default function App() {
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      router.navigate('login');
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <View style={styles.container}>
-      <LottieView
-        source={require("../assets/Water Loader.json")}
-        style={{ width: "100%", height: "100%" }}
-        autoPlay
-        loop={false}
-        autosize
-        onAnimationFinish={() => router.navigate('login')}
+      <Image
+        source={require("../assets/splash-icon.png")}
+        style={{ width: 300, height: 300 }}
       />
       <StatusBar style="auto" />
     </View>

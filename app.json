@@ -3,6 +3,7 @@
     "name": "splashBrandao",
     "slug": "splashBrandao",
     "version": "1.0.0",
+    "scheme": "splashbrandao",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",

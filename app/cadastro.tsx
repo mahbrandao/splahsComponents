@@ -4,13 +4,14 @@ import styles from "./css/style";
 import { Link } from "expo-router";
 import FormField from "./components/FormField";
 
+
 export default function Cadastro() {
   return (
     <View style={styles.container}>
       <View>
         <Image
           style={styles.img}
-          source={require("../assets/sesisenai.png")}
+          source={require("../assets/image.png")}
         />
       </View>
 

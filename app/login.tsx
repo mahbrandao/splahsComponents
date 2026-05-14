@@ -11,7 +11,7 @@ export default function Login() {
       <View>
         <Image
           style={styles.img}
-          source={require("../assets/sesisenai.png")}
+          source={require("../assets/image.png")}
         ></Image>
       </View>
       <View style={styles.form}>
