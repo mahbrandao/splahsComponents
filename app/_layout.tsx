@@ -8,6 +8,7 @@ export default function RootLayout() {
       <Stack.Screen name="cadastro" />
       <Stack.Screen name="esqueciSenha" />
       <Stack.Screen name="home" />
+      <Stack.Screen name="dashboard/cursos" />
     </Stack>
   );
 }
